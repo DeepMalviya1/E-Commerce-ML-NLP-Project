@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+plotly
+missingno
+plotly_express
+xgboost
+imbalanced-learn
+nltk
+spacy
+deep-translator
+prophet

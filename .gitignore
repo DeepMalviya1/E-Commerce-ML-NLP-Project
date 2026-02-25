@@ -1,0 +1,16 @@
+# Virtual env
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset (raw only)
+data/raw/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
