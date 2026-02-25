@@ -58,7 +58,7 @@ The dataset consists of 9 CSV files covering the complete order lifecycle on the
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone <https://github.com/DeepMalviya1/E-Commerce-ML-NLP-Project>
 cd project
 
 # Create virtual environment
